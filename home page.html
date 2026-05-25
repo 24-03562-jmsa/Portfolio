@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jane's Portfolio</title>
+  <link rel="stylesheet" href="home page.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+    <img src="H LOGO.png" alt="Jane Logo">
+  </div>
+    <nav>
+      <ul>
+        <li><a href="home page.html">HOME</a></li>
+        <li><a href="works.html">WORKS</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="section hero">
+  <button class="see-more" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    See More
+  </button>
+</section>
+
+
+ <section id="about" class="section about">
+  <div class="about-container">
+    <!-- Left side: Polaroid images horizontally -->
+    <div class="polaroids">
+      <div class="polaroid"><img src="h jane 1.jpg" alt="Jane 1"></div>
+      <div class="polaroid"><img src="h jane 2.jpg" alt="Jane 2"></div>
+      <div class="polaroid"><img src="h jane 3.jpg" alt="Jane 3"></div>
+    </div>
+
+     <!-- Right side: Text content -->
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m Jane, currently a 2nd year student of Bachelor of Computer Engineering Technology.  
+        I enjoy designing websites that are minimalist yet full of life.  
+        My passion lies in blending creativity with technology to build experiences that feel warm and engaging.  
+        Beyond coding, I love exploring design aesthetics, experimenting with playful effects, and bringing ideas to life through interactive projects.  
+        I aim to create digital experiences that not only function well but also spark joy and curiosity in every visitor.
+      </p>
+      <button onclick="window.location.href='about.html'">See More</button>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="section featured">
+
+  <!-- Cards -->
+  <div class="container">
+    <!-- card 1 -->
+    <div class="card card-project">
+      <img src="h project 1.png" alt="Projects Image">
+      <h3>Projects</h3>
+      <p>A collection of web designs, interactive layouts, and creative builds that merge clean code with playful effects. Each project reflects my journey of blending technical precision with creative imagination.</p>
+     <button onclick="window.location.href='works.html'">See More</button>
+
+    </div>
+    <!-- card 2 -->
+    <div class="card card-skills">
+      <img src="h skills 1.jpg" alt="Skills Image">
+      <h3>Skills</h3>
+      <p>I have experience in HTML/CSS and coding in different languages, giving me a solid technical base. I also work with multimedia graphics, photography, and public speaking to express ideas creatively.</p>
+     <button onclick="window.location.href='works.html'">See More</button>
+
+    </div>
+    <!-- card 3 -->
+    <div class="card card-achievements">
+      <img src="h achievment 1.jpg" alt="Achievements Image">
+      <h3>Achievements</h3>
+      <p>Recognitions, awards, and milestones that highlight my growth as a designer and developer. These achievements showcase the dedication and creativity I bring to every project.</p>
+     <button onclick="window.location.href='works.html'">See More</button>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Section 4: Call to Action -->
+  <section id="services" class="section cta">
+    <div class="cta-content">
+      <h2>Let’s Work Together!</h2>
+      <p>Interested in collaborating or seeing more of my work?</p>
+      <button onclick="window.location.href='contact.html'">Contact Me</button>
+    </div>
+  </section>
+
+  <!-- Section 5: Footer -->
+  <footer id="contact">
+    <p>© 2026 Jane’s Portfolio | Connect with me on social media</p>
+    <div class="socials">
+      <a href="https://www.facebook.com/jane.sanantonio.96/">Facebook</a>
+      <a href="https://www.instagram.com/janeney26/">Instagram</a>
+      <a href="https://www.linkedin.com/in/jane-san-antonio-523514411/">Linkedin</a>
+      
+    </div>
+  </footer>
+
+  <script src="home page.js"></script>
+</body>
+</html>
